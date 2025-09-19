@@ -1,0 +1,40 @@
+.intro-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #111;
+  color: white;
+  font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  animation: fadeOut 0.5s ease-out 2.5s forwards;
+}
+
+.intro-title {
+  font-size: 5rem;
+  font-weight: 800;
+  color: #E50914; /* Netflix Red */
+  margin-bottom: 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.intro-subtitle {
+  font-size: 1.5rem;
+  animation: fadeIn 1s ease-in 0.5s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; visibility: hidden; }
+}
